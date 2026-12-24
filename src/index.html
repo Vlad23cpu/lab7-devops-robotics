@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог робототехнічних наборів</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-head">
+      <p class="eyebrow">ФІТІС ЧДТУ / Лабораторна робота №7</p>
+      <h1>Каталог робототехнічних наборів</h1>
+    </header>
+
+    <section class="controls" aria-label="Пошук і фільтрація">
+      <div class="field">
+        <label for="search">Пошук за назвою</label>
+        <input id="search" type="search" placeholder="Наприклад, ESP32 або Starter" />
+      </div>
+      <div class="field">
+        <label for="platform">Платформа</label>
+        <select id="platform">
+          <option value="all">Усі платформи</option>
+        </select>
+      </div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <ul id="items" class="kit-list"></ul>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
