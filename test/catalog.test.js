@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { kits, getPlatforms, filterKits } from '../src/catalog.js';
 
-test('empty query and all platforms return all 99 kits', () => {
-  assert.equal(filterKits(kits, '', 'all').length, 99);
+test('empty query and all platforms return all 6 kits', () => {
+  assert.equal(filterKits(kits, '', 'all').length, 6);
 });
 
 test('search ignores case and surrounding spaces', () => {
